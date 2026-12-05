@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0e2130" />
+  <meta name="description" content="Shafiq Kaja Mohideen — Data Engineer and Analytics Engineer. Building reliable data pipelines, reconciling data across systems, and creating trusted datasets for analytics." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shafiq Kaja Mohideen | Data & Analytics Engineering" />
+  <meta property="og:description" content="I move data. I make the numbers match. Explore my work in data engineering, analytics engineering, and trustworthy business reporting." />
+  <meta property="og:url" content="https://shafiq-sh.github.io/" />
+  <title>Shafiq Kaja Mohideen | Data & Analytics Engineer</title>
+  <style>
+    :root {
+      --navy: #0e2130;
+      --dark: #132936;
+      --ink: #1d3340;
+      --muted: #637785;
+      --mint: #67d5bb;
+      --teal: #167b77;
+      --paper: #fbfaf7;
+      --cream: #f4f4ed;
+      --line: #dce4e0;
+      --white: #fff;
+      --radius: 18px;
+      --shadow: 0 24px 70px rgba(8, 34, 43, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    ::selection { background: #bdf3e3; color: var(--navy); }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #28b5a3; outline-offset: 4px; }
+    .container { max-width: 1140px; padding: 0 32px; margin: 0 auto; }
+    .topbar { position: sticky; top: 0; z-index: 50; background: rgba(14,33,48,.96); color: white; backdrop-filter: blur(18px); border-bottom: 1px solid rgba(255,255,255,.11); }
+    .nav { display: flex; justify-content: space-between; align-items: center; min-height: 76px; gap: 25px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 740; font-size: 14px; letter-spacing: .01em; white-space: nowrap; }
+    .brand-mark { width: 39px; height: 39px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; color: var(--navy); background: var(--mint); font-size: 14px; letter-spacing: -.07em; }
+    .navlinks { display: flex; gap: 26px; align-items: center; }
+    .navlinks a { text-decoration: none; font-size: 13px; font-weight: 610; color: #cddadd; transition: color .2s; }
+    .navlinks a:hover { color: white; }
+    .navlinks a.nav-cta { border: 1px solid rgba(103,213,187,.65); border-radius: 100px; color: #baf2e1; padding: 9px 16px; }
+    .navlinks a.nav-cta:hover { color: var(--navy); background: var(--mint); }
+    .hero { position: relative; overflow: hidden; color: white; background: var(--navy); }
+    .hero::before { content: ""; pointer-events: none; position: absolute; top: -210px; right: -180px; width: 800px; height: 720px; background: radial-gradient(circle,rgba(49,126,117,.18),transparent 63%); }
+    .hero::after { content: ""; pointer-events: none; position: absolute; bottom: -270px; left: -220px; width: 700px; height: 660px; background: radial-gradient(circle,rgba(58,119,153,.14),transparent 65%); }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.12fr .88fr; gap: 72px; align-items: center; min-height: 650px; padding-top: 82px; padding-bottom: 105px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #9ce9d6; text-transform: uppercase; letter-spacing: .17em; font-size: 11px; font-weight: 800; }
+    .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--mint); border-radius: 2px; }
+    h1,h2,h3,p { margin-top: 0; }
+    h1 { font-size: clamp(44px, 5.6vw, 74px); letter-spacing: -.058em; line-height: 1.08; font-weight: 775; margin: 23px 0; }
+    .hero h1 em { font-style: normal; color: var(--mint); }
+    .hero-intro { color: #c8d8dd; font-size: 17px; line-height: 1.8; max-width: 550px; margin-bottom: 27px; }
+    .hero-person { color: #fbfcfa; font-size: 16px; font-weight: 730; margin-bottom: 7px; }
+    .hero-role { color: #8faeb6; font-size: 13px; letter-spacing: .055em; margin-bottom: 30px; }
+    .actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 10px; text-decoration: none; padding: 13px 20px; font-size: 13px; font-weight: 760; transition: transform .2s, background .2s, color .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--mint); color: #112b31; }
+    .btn-primary:hover { background: #a6efdc; }
+    .btn-outline { color: white; border: 1px solid #67808a; }
+    .btn-outline:hover { border-color: #bfdbd4; background: rgba(255,255,255,.08); }
+    .hero-small { margin-top: 24px; color: #9cb5bd; font-size: 12px; }
+    .hero-small span { margin-right: 20px; }
+    .flow-panel { background: linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.035)); border: 1px solid rgba(211,249,239,.15); border-radius: 24px; padding: 30px; box-shadow: 0 28px 90px rgba(0,0,0,.15); }
+    .panel-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 25px; }
+    .panel-overline { text-transform: uppercase; letter-spacing: .14em; font-size: 10px; font-weight: 800; color: #dce8e7; }
+    .panel-label { color: #89b8b5; border: 1px solid rgba(103,213,187,.27); border-radius: 20px; padding: 4px 10px; font-size: 10px; }
+    .steps { display: grid; gap: 0; }
+    .step { position: relative; display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: center; min-height: 87px; }
+    .step:not(:last-child)::after { content: ""; width: 1px; background: #467c77; position: absolute; height: 23px; bottom: -12px; left: 23px; }
+    .step-number { display: flex; align-items: center; justify-content: center; width: 47px; height: 47px; border: 1px solid #47736f; color: #9aebd8; border-radius: 12px; font-size: 13px; font-weight: 850; background: #193a42; }
+    .step-title { color: white; font-weight: 750; letter-spacing: -.02em; font-size: 16px; line-height: 1.3; }
+    .step-desc { color: #9eafb5; font-size: 12px; line-height: 1.5; margin-top: 4px; }
+    .panel-bottom { margin-top: 22px; display: flex; align-items: center; gap: 8px; color: #9ce9d6; font-size: 12px; border-top: 1px solid rgba(255,255,255,.12); padding-top: 18px; font-weight: 650; }
+    .pulse { height: 7px; width: 7px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px rgba(103,213,187,.1); }
+    .section { padding: 99px 0; }
+    .section-white { background: white; }
+    .section-cream { background: #f5f6f2; }
+    .section-head { max-width: 690px; margin-bottom: 34px; }
+    .section-kicker { color: #167b77; font-weight: 800; font-size: 11px; letter-spacing: .15em; text-transform: uppercase; margin-bottom: 14px; }
+    h2 { font-size: clamp(30px,3.6vw,43px); letter-spacing: -.045em; line-height: 1.2; color: var(--navy); margin-bottom: 15px; }
+    .section-head p:last-child { color: var(--muted); font-size: 16px; max-width: 650px; }
+    .strengths { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .strength { background: #fbfcfa; border: 1px solid #e3e9e4; border-radius: var(--radius); padding: 30px 27px; }
+    .strength-num { display: inline-flex; width: 42px; height: 42px; border-radius: 12px; background: #e1f4ed; color: #137467; align-items: center; justify-content: center; font-size: 13px; font-weight: 840; margin-bottom: 23px; }
+    .strength h3 { color: var(--navy); font-size: 19px; letter-spacing: -.03em; margin-bottom: 11px; }
+    .strength p { font-size: 14px; color: var(--muted); margin-bottom: 0; }
+    .stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 0; border: 1px solid var(--line); border-radius: var(--radius); background: white; margin-top: 30px; }
+    .stat { padding: 26px 28px; }
+    .stat:not(:last-child) { border-right: 1px solid var(--line); }
+    .stat strong { font-size: 29px; line-height: 1.2; color: var(--navy); letter-spacing: -.05em; display: block; }
+    .stat span { display: block; color: var(--muted); font-size: 12px; line-height: 1.5; margin-top: 7px; }
+    .timeline { position: relative; margin-left: 12px; padding-left: 37px; border-left: 1px solid #cedcd6; }
+    .job { position: relative; margin-bottom: 38px; }
+    .job:last-child { margin-bottom: 0; }
+    .job::before { content: ""; position: absolute; left: -44px; top: 8px; height: 13px; width: 13px; background: var(--teal); border: 3px solid #e6f4eb; border-radius: 50%; }
+    .job-header { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; }
+    .job h3 { font-size: 21px; letter-spacing: -.033em; color: var(--navy); margin: 0 0 5px; }
+    .job-date { color: var(--muted); font-weight: 660; font-size: 12px; white-space: nowrap; }
+    .job-org { color: var(--teal); font-size: 13px; font-weight: 740; margin-bottom: 14px; }
+    .job ul { margin: 0; padding-left: 18px; color: #526b75; font-size: 14px; }
+    .job li { margin-bottom: 8px; }
+    .projects { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
+    .project { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); background: white; padding: 29px; min-height: 290px; }
+    .project-top { font-size: 10px; font-weight: 830; letter-spacing: .12em; text-transform: uppercase; color: #1a817a; margin-bottom: 16px; }
+    .project h3 { font-size: 22px; letter-spacing: -.035em; color: var(--navy); margin-bottom: 11px; }
+    .project p { font-size: 14px; color: var(--muted); }
+    .pillrow { display: flex; gap: 7px; flex-wrap: wrap; margin-top: auto; }
+    .pill { background: #edf6f1; color: #246f67; font-size: 11px; font-weight: 670; padding: 5px 9px; border-radius: 6px; }
+    .toolbox { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+    .toolgroup { padding: 25px 26px; background: white; border-radius: 16px; border: 1px solid var(--line); }
+    .toolgroup h3 { font-size: 14px; color: var(--navy); letter-spacing: -.012em; margin-bottom: 16px; }
+    .tool-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { background: #f4f7f5; border: 1px solid #e1e9e4; border-radius: 7px; padding: 5px 10px; font-size: 12px; color: #536b72; }
+    .edu { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; }
+    .edu-card { border: 1px solid var(--line); border-radius: 16px; background: #fff; padding: 28px; }
+    .edu-school { font-weight: 775; color: var(--navy); font-size: 18px; }
+    .edu-degree { margin-top: 7px; color: #576f7b; font-size: 14px; }
+    .edu-year { margin-top: 15px; font-size: 11px; color: var(--teal); font-weight: 750; }
+    .contact { padding: 82px 0; background: var(--navy); color: white; }
+    .contact-grid { display: flex; gap: 36px; align-items: center; justify-content: space-between; }
+    .contact h2 { color: white; margin-bottom: 16px; }
+    .contact p { color: #b5c7cb; max-width: 540px; margin-bottom: 0; }
+    .contact .actions { justify-content: flex-end; }
+    .footer { background: #0b1a26; color: #9eb2b9; border-top: 1px solid #1f3b46; padding: 22px 0; font-size: 12px; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .footer-links a { text-decoration: none; }
+    .footer-links a:hover { color: white; }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 43px; padding-top: 72px; padding-bottom: 70px; }
+      .flow-panel { max-width: 600px; }
+      .strengths, .toolbox { grid-template-columns: 1fr 1fr; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .stat:nth-child(2) { border-right: none; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .contact-grid { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 620px) {
+      .container { padding: 0 21px; }
+      .nav { min-height: 68px; }
+      .brand { font-size: 12px; }
+      .navlinks { gap: 10px; }
+      .navlinks a { display: none; }
+      .navlinks a.nav-cta { display: inline; font-size: 11px; padding: 7px 11px; }
+      .hero-grid { padding-top: 57px; }
+      h1 { font-size: clamp(42px, 12vw, 64px); }
+      .hero-intro { font-size: 15px; }
+      .section { padding: 67px 0; }
+      .strengths, .projects, .toolbox, .edu { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2,1fr); }
+      .stat { padding: 20px; }
+      .stat strong { font-size: 23px; }
+      .timeline { padding-left: 27px; }
+      .job::before { left: -34px; }
+      .job-header { display: block; }
+      .job-date { display: block; margin-top: 4px; }
+      .contact { padding: 60px 0; }
+      .contact .actions { justify-content: flex-start; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Shafiq Kaja Mohideen, back to top"><span class="brand-mark">SK</span><span>SHAFIQ KAJA MOHIDEEN</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a class="nav-cta" href="#contact">Let's connect ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Data engineering / Analytics engineering</div>
+          <h1 id="hero-heading">I move data.<br><em>I make the<br>numbers match.</em></h1>
+          <p class="hero-intro">I build reliable data pipelines, integrate disparate systems, reconcile complex datasets, and make business metrics trustworthy and easy to use.</p>
+          <p class="hero-person">Shafiq Kaja Mohideen</p>
+          <p class="hero-role">Data &amp; Analytics Engineer · Atlanta, Georgia</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#experience">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-small"><span>SQL + Python</span><span>Microsoft Fabric</span><span>Power BI</span></p>
+        </div>
+        <div class="flow-panel" aria-label="My approach: ingest data, model it, validate it, and deliver insights">
+          <div class="panel-top"><span class="panel-overline">How I create trusted data</span><span class="panel-label">01 → 04</span></div>
+          <div class="steps">
+            <div class="step"><span class="step-number">01</span><div><div class="step-title">Ingest &amp; integrate</div><div class="step-desc">Bring data together from disparate sources.</div></div></div>
+            <div class="step"><span class="step-number">02</span><div><div class="step-title">Model &amp; transform</div><div class="step-desc">Build reusable, business-friendly data layers.</div></div></div>
+            <div class="step"><span class="step-number">03</span><div><div class="step-title">Validate &amp; reconcile</div><div class="step-desc">Investigate mismatched numbers and improve quality.</div></div></div>
+            <div class="step"><span class="step-number">04</span><div><div class="step-title">Deliver &amp; enable</div><div class="step-desc">Power reliable reporting and self-service analytics.</div></div></div>
+          </div>
+          <div class="panel-bottom"><span class="pulse" aria-hidden="true"></span> Reliable data. Clear decisions.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-white" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">01 / What I do</div>
+          <h2 id="about-heading">Turning messy data into something people can trust.</h2>
+          <p>I enjoy the engineering work behind the numbers: moving data between systems, matching entities, fixing inconsistencies, and building clean data foundations that enable analytics.</p>
+        </div>
+        <div class="strengths">
+          <article class="strength"><span class="strength-num">01</span><h3>Data engineering</h3><p>ETL/ELT pipelines, enterprise integrations, data migration, orchestration, and cloud-based processing.</p></article>
+          <article class="strength"><span class="strength-num">02</span><h3>Data quality &amp; reconciliation</h3><p>Entity resolution, master data management, validation, and investigating why numbers don't match.</p></article>
+          <article class="strength"><span class="strength-num">03</span><h3>Analytics engineering</h3><p>Reusable analytical models, semantic layers, KPI definitions, Power BI dashboards, and trusted reporting.</p></article>
+        </div>
+        <div class="stats" aria-label="Experience highlights">
+          <div class="stat"><strong>5+ yrs</strong><span>Data engineering experience</span></div>
+          <div class="stat"><strong>25+</strong><span>Clients supported with data and analytics</span></div>
+          <div class="stat"><strong>$1.5M</strong><span>Projected logistics savings identified</span></div>
+          <div class="stat"><strong>60%</strong><span>Reported defect reduction from automation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-cream" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">02 / Experience</div><h2 id="experience-heading">Experience built around real business problems.</h2><p>From banking integration to logistics data platforms, I've worked across the pipeline—from source systems to decision-ready reporting.</p></div>
+        <div class="timeline">
+          <article class="job"><div class="job-header"><h3>Revenue Management Analyst</h3><span class="job-date">Jan 2025 – Present</span></div><div class="job-org">AFS Logistics · Atlanta, GA</div><ul>
+            <li>Architected master data management pipelines using hash-key entity resolution to integrate disparate data sources.</li>
+            <li>Led migration of 3+ sources to Microsoft Fabric, implementing Bronze, Silver, and Gold data layers for analytics across 25+ clients.</li>
+            <li>Developed SQL, SSIS, SSAS, DAX, and Power BI solutions for consolidated reporting and secure client-specific insights.</li>
+            <li>Built a web application and AI agent that automated monthly data updates and validation, saving 8 hours of manual work per month.</li>
+          </ul></article>
+          <article class="job"><div class="job-header"><h3>Business Analytics Manager</h3><span class="job-date">Aug 2023 – Jan 2025</span></div><div class="job-org">AFS Logistics · Dallas, TX</div><ul>
+            <li>Managed 10+ concurrent analytics and RFP projects for commercial and executive stakeholders.</li>
+            <li>Used SQL, Python, Power BI, and Excel to analyze transportation costs and identify $1.5M in projected savings across 25+ clients.</li>
+          </ul></article>
+          <article class="job"><div class="job-header"><h3>Information Technology Specialist</h3><span class="job-date">Sep 2022 – Aug 2023</span></div><div class="job-org">University of Washington · Seattle, WA</div><ul>
+            <li>Evaluated cloud migration approaches and supported migration of 1,200 user accounts to AWS, communicating tradeoffs to nontechnical teams.</li>
+          </ul></article>
+          <article class="job"><div class="job-header"><h3>Data Engineer</h3><span class="job-date">Oct 2017 – Dec 2022</span></div><div class="job-org">Wipro · Bengaluru, India</div><ul>
+            <li>Built Informatica ETL pipelines integrating banking data as part of a data integration effort for two major UAE banks.</li>
+            <li>Automated Git delta reporting with Python and shell scripts, reducing defects by 60% and saving approximately 400 developer hours.</li>
+          </ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-white" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">03 / Selected projects</div><h2 id="projects-heading">A few things I've built.</h2><p>Selected academic engineering projects exploring orchestration, cloud services, and real-time data processing.</p></div>
+        <div class="projects">
+          <article class="project"><div class="project-top">University of Washington · Data engineering</div><h3>Twitter Data Pipeline</h3><p>Created a Twitter API ingestion pipeline with Python and Apache Airflow on AWS, using automated scheduling and monitoring to improve workflow efficiency.</p><div class="pillrow"><span class="pill">Python</span><span class="pill">Airflow</span><span class="pill">AWS EC2</span><span class="pill">S3</span></div></article>
+          <article class="project"><div class="project-top">University of Washington · Streaming</div><h3>Real-Time Market Data Pipeline</h3><p>Developed a simulated streaming data pipeline using Kafka and AWS services to ingest and analyze stock-market events.</p><div class="pillrow"><span class="pill">Kafka</span><span class="pill">Python</span><span class="pill">Glue</span><span class="pill">Athena</span></div></article>
+        </div>
+        <p style="margin:24px 0 0; font-size:14px; color:var(--muted)">More on <a href="https://github.com/shafiq-sh/" target="_blank" rel="noopener noreferrer" style="color:var(--teal);font-weight:750">GitHub ↗</a> and <a href="https://public.tableau.com/app/profile/shafiq2895/vizzes" target="_blank" rel="noopener noreferrer" style="color:var(--teal);font-weight:750">Tableau Public ↗</a>.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-cream" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">04 / Tool stack</div><h2 id="skills-heading">Tools I use to make data useful.</h2><p>Hands-on experience across data movement, data modeling, cloud infrastructure, automation, and business intelligence.</p></div>
+        <div class="toolbox">
+          <div class="toolgroup"><h3>Data &amp; programming</h3><div class="tool-tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">PL/SQL</span><span class="tag">Shell scripting</span><span class="tag">Data modeling</span></div></div>
+          <div class="toolgroup"><h3>Pipelines &amp; platforms</h3><div class="tool-tags"><span class="tag">Microsoft Fabric</span><span class="tag">Informatica</span><span class="tag">SSIS / SSAS</span><span class="tag">Airflow</span><span class="tag">Spark</span><span class="tag">Kafka</span></div></div>
+          <div class="toolgroup"><h3>Cloud &amp; analytics</h3><div class="tool-tags"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Tableau</span><span class="tag">Git</span><span class="tag">Docker</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">05 / Education</div><h2 id="education-heading">Where I started.</h2></div>
+        <div class="edu">
+          <div class="edu-card"><div class="edu-school">University of Washington</div><div class="edu-degree">M.S. Information Management · Business Intelligence &amp; Data Science · GPA 4.0/4.0</div><div class="edu-year">2023 · Seattle, Washington</div></div>
+          <div class="edu-card"><div class="edu-school">BSA Crescent University</div><div class="edu-degree">B.E. Electrical &amp; Electronics Engineering</div><div class="edu-year">2017 · Chennai, India</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-heading"><div class="container contact-grid">
+      <div><div class="eyebrow">Let's build trustworthy data</div><h2 id="contact-heading">Have a data problem<br>worth solving?</h2><p>I'm interested in data engineering and analytics engineering work involving data integrations, reconciliation, reusable models, and trusted metrics.</p></div>
+      <div class="actions"><a href="mailto:shafiqreshid@gmail.com" class="btn btn-primary">Email me ↗</a><a href="https://www.linkedin.com/in/shafiq-k/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Connect on LinkedIn ↗</a></div>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><span>© 2026 Shafiq Kaja Mohideen. Built for the web.</span><div class="footer-links"><a href="https://github.com/shafiq-sh/" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://public.tableau.com/app/profile/shafiq2895/vizzes" target="_blank" rel="noopener noreferrer">Tableau</a><a href="https://www.linkedin.com/in/shafiq-k/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></footer>
+</body>
+</html>
